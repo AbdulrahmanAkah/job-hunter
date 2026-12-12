@@ -5,70 +5,48 @@ Please write a short, tailored cover letter (150–220 words) for each job below
 **My profile:** _(paste your CV summary here)_
 
 ---
-## 1. FDE & AI Platform Engineering Manager, Corp IT
-- **Company:** Dropbox
-- **Location:** Anywhere in the World
-- **Link:** https://weworkremotely.com/remote-jobs/dropbox-fde-ai-platform-engineering-manager-corp-it-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs  (via We Work Remotely)
-- **Score:** 50 — automation 60↑: zapier, workflow automation, automation, api integration · ai 25: ai agent | − seniority -20: 5+ years
+## 1. Founding GTM
+- **Company:** Clera
+- **Location:** Worldwide
+- **Link:** https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api  (via Himalayas)
+- **Score:** 59 — automation 38: n8n, automation · ai 25: ai agent
 
-Headquarters: Remote - Mexico
-Role Description
-As the FDE & AI Platform Manager on Dropbox’s AI, Automations and Systems Engineering team, you’ll lead Forward Deployed Engineers and AI Platform Engineers who build solutions for Finance, Go-to-Market, Customer Experience, People, and Security. Your team will take use cases from intake to production, reducing manual work and cycle times and measuring the impact of what it ships.
-You’ll also build and lead the function that operates, governs, and drives adoption of Dropbox’s enterprise AI and automation platforms, including ChatGPT Enterprise, Claude, Gemini, Replit, Workato, Zapier, and UiPath. You’ll stay hands-on in solution design while advising leadership on which platforms to adopt, expand, or consolidate.
-Our Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here .
-Responsibilities
-• Hire, develop, and lead Forward Deployed Engineers and AI Platform Engineers. Own the use-case backlog, prioritize competing requests, and staff projects through production.
-• Run enterprise platform oper …
-
----
-## 2. FDE & AI Platform Engineering Manager, Corp IT
-- **Company:** Dropbox
-- **Location:** Anywhere in the World
-- **Link:** https://weworkremotely.com/remote-jobs/dropbox-fde-ai-platform-engineering-manager-corp-it?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs  (via We Work Remotely)
-- **Score:** 50 — automation 60↑: zapier, workflow automation, automation, api integration · ai 25: ai agent | − seniority -20: 5+ years
-
-Headquarters: Remote - Canada: Select locations
-Role Description
-As the FDE & AI Platform Manager on Dropbox’s AI, Automations and Systems Engineering team, you’ll lead Forward Deployed Engineers and AI Platform Engineers who build solutions for Finance, Go-to-Market, Customer Experience, People, and Security. Your team will take use cases from intake to production, reducing manual work and cycle times and measuring the impact of what it ships.
-You’ll also build and lead the function that operates, governs, and drives adoption of Dropbox’s enterprise AI and automation platforms, including ChatGPT Enterprise, Claude, Gemini, Replit, Workato, Zapier, and UiPath. You’ll stay hands-on in solution design while advising leadership on which platforms to adopt, expand, or consolidate.
-Our Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here .
-Responsibilities
-• Hire, develop, and lead Forward Deployed Engineers and AI Platform Engineers. Own the use-case backlog, prioritize competing requests, and staff projects through production.
-• Run enterp …
+About the Role
+As the first go-to-market leader at an early-stage AI infrastructure company, you will own the commercial motion from the ground up. You will work closely with founders and engineering to turn founder-led selling into a repeatable growth engine.
+What You'll Do
+• Define how to reach buyers, position the product, and close deals across the commercial cycle.
+• Run full-cycle sales, including discovery and product demos, with technical buyers such as CTOs, platform leaders, and founding engineers.
+• Build a community of agent builders and develop referrals and case studies into distribution channels.
+• Create partnerships with agent frameworks, observability platforms, accelerators, and venture capital platform teams.
+• Generate pipeline through meetups, hackathons, conferences, and other events.
+• Design and automate the growth funnel using tools such as Clay, Apollo, Instantly, and n8n.
+What We're Looking For
+• Two to five years of experience in go-to-market, sales, or business development, including closing mid-market or enterprise deals through a full sales cycle.
+• Experience building or scaling a repeatable sales process or go-to-market motion.
+• Experience conduct …
 
 ---
-## 3. Partner Solutions Engineer
-- **Company:** Glean
-- **Location:** Anywhere in the World
-- **Link:** https://weworkremotely.com/remote-jobs/glean-partner-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs  (via We Work Remotely)
-- **Score:** 35 — ai 45↑: ai agent, agentic, llm | − seniority -12: 4+ years
-
-Headquarters: Remote - Japan
-About Glean:
-Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles.
-At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every employee. This foundation powers Glean’s agentic capabilities - AI agents that automate real work across teams by accessing the industry’s broadest range of data: enterprise and world, structured and unstructured, historical and real-time. The result: measurable business impact through faster onboarding, hours of productivity gained each week, and smarter, safer decisi …
-
----
-## 4. Screening Manager
+## 2. Security Engineer, Infrastructure
 - **Company:** Coinbase
 - **Location:** Anywhere in the World
-- **Link:** https://weworkremotely.com/remote-jobs/coinbase-screening-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs  (via We Work Remotely)
-- **Score:** 34 — automation 38: ai automation, automation · ai 25: ai agent | − seniority -25: senior, 5+ years
+- **Link:** https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs  (via We Work Remotely)
+- **Score:** 38 — automation 8: automation · ai 25: ai agent
 
 Headquarters: Remote - USA
 Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.
-Our Sanctions Advisory team, part of our Compliance organization, protects Coinbase, our customers, and the cryptoeconomy from sanctions and illicit finance risk. As Screening Manager, you'll own our global sanctions, PEP, and adverse media screening program across retail, institutional, fiat, travel rule, and on-chain products. You'll partner with Global Financial Crime Operations (GFCO), screening vendors, and Product and Engineering to make screen …
+Security Engineer, Cloud Security
+Coinbase’s Cloud Security team protects the cloud and compute platforms that power our applications. In this role, you’ll build security controls and help engineering teams design and operate secure systems. You’ll review cloud configurations and architecture, turn security requirements into automated policies, and build guardrails that make Coinbase’s platforms secure by default. Your work will support Coinbase’s mi …
 
 ---
-## 5. People Systems & Payroll Analyst
-- **Company:** Carrot
-- **Location:** Anywhere in the World
-- **Link:** https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs  (via We Work Remotely)
-- **Score:** 33 — automation 28: workflow automation, automation
+## 3. Software Engineer II with Accounting Experience
+- **Company:** Sezzle
+- **Location:** Anywhere in the World, 🇹🇷 Türkiye
+- **Link:** https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs  (via We Work Remotely)
+- **Score:** 20 — automation 8: automation · ai 8: python
 
-Headquarters: Remote
-About Carrot:
-Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide.
-Carrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at get-carrot.com .
-The Opportunity
-Carrot's People team is building a way of working where systems, autom …
+Headquarters: Türkiye, Remote
+The salary range for this role is $2,800 - $6,000 per month (Gross in USD)
+About Sezzle:
+With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!
+About the Role:
+We are seeking a talented and motivated Software Engineer with a unique blend of accounting experience who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive i …
